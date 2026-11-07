@@ -1,12 +1,12 @@
 // NutriFlow servis calisani: uygulama kabugunu onbellege alir, cevrimdisi da acilir.
 // Gezinme istekleri once agdan denenir (guncel surum), basarisizsa onbellekten verilir.
-const CACHE = "nutriflow-v1";
+const CACHE = "nutriflow-v2";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches
       .open(CACHE)
-      .then((cache) => cache.addAll(["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"]))
+      .then((cache) => cache.addAll(["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png?v=2", "./icons/icon-512.png?v=2"]))
       .then(() => self.skipWaiting()),
   );
 });

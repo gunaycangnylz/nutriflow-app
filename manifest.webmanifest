@@ -1,0 +1,24 @@
+{
+  "name": "NutriFlow · Diyetisyen platformu",
+  "short_name": "NutriFlow",
+  "description": "Diyetisyenler için randevu, danışan, plan, ölçüm, muhasebe ve klinik yönetimi.",
+  "lang": "tr",
+  "id": "./",
+  "start_url": "./#/dietitian",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f6f2",
+  "theme_color": "#0f1a15",
+  "categories": ["health", "medical", "productivity", "business"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Bugün", "url": "./#/dietitian", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Takvim", "url": "./#/dietitian/calendar", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Danışanlar", "url": "./#/dietitian/clients", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

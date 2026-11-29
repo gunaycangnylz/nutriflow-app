@@ -1,0 +1,4 @@
+{
+  "body": "{\"app\":\"nutriflow\",\"channel\":\"stable\",\"seq\":1795963479,\"version\":\"0.6.0\",\"date\":\"2026-11-29T14:44:39.290Z\",\"notes\":[\"Uygulama içi otomatik güncelleme (imzalı)\",\"Kararlı ve beta kanalı, geri alma\",\"İnternet üzerinden telefondan kontrol\"],\"rollback\":false,\"win\":{\"file\":\"files/NutriFlow-Kurulum-0.6.0.exe\",\"sha256\":\"42644609f1cd1d2c079d95eff3400df6a43ea65c8e9a52bd6098610740b470ef\",\"size\":121943380,\"url\":\"https://github.com/gunaycangnylz/nutriflow-app/releases/download/v0.6.0/NutriFlow-Kurulum-0.6.0.exe\"}}",
+  "sig": "KhcdAkjPJfsB8xPjJkSQ8OL3nmPhVaT8ztbePd4HWEYPzmWAaUCvLUCE0tNVDAvAd00kvMwnPfWYgfMxUOAOiw"
+}

@@ -17,5 +17,31 @@
       "size": 121943380,
       "url": "https://github.com/gunaycangnylz/nutriflow-app/releases/download/v0.6.0/NutriFlow-Kurulum-0.6.0.exe"
     }
+  },
+  {
+    "app": "nutriflow",
+    "channel": "stable",
+    "seq": 1795964045,
+    "version": "0.6.0",
+    "date": "2026-11-29T14:54:05.969Z",
+    "notes": [
+      "Uygulama içi otomatik güncelleme (imzalı)",
+      "Kararlı ve beta kanalı, geri alma",
+      "İnternet üzerinden telefondan kontrol",
+      "Android uygulaması (imzalı APK)"
+    ],
+    "rollback": false,
+    "win": {
+      "file": "files/NutriFlow-Kurulum-0.6.0.exe",
+      "sha256": "42644609f1cd1d2c079d95eff3400df6a43ea65c8e9a52bd6098610740b470ef",
+      "size": 121943380,
+      "url": "https://github.com/gunaycangnylz/nutriflow-app/releases/download/v0.6.0/NutriFlow-Kurulum-0.6.0.exe"
+    },
+    "apk": {
+      "file": "files/NutriFlow-0.6.0.apk",
+      "sha256": "b063d65b396b840665984000faf546c93b83f58054f97fe4f6c14ba20cacfc06",
+      "size": 3499435,
+      "versionCode": 600999
+    }
   }
 ]
